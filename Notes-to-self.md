@@ -1,0 +1,1 @@
+Get cards in oracle format if possible (if not for whatever reason put note here)
